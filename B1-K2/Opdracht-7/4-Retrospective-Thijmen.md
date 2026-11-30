@@ -29,7 +29,7 @@ Datum : 2026-11-26
 
 ## Inleiding
 
-In dit document wordt een evaluatie gegeven over het proces om de wensen en eisen, planning en ontwerp te komen. Daarnaast wordt een beeld gegeven van de voortgang.
+In dit document wordt het proces tot het vastleggen van wensen, eisen, planning en ontwerp geëvalueerd. Daarnaast wordt een beeld gegeven van de voortgang.
 
 ## Retrospectivemeeting
 
@@ -39,24 +39,24 @@ Link naar de drive: https://drive.google.com/drive/folders/1dsDmUwHecj-JX98afhMb
 
 ## Wat ging goed
 
-Bijna alle ingeplande features kwamen af in de tijden die we hebben ingepland. We gingen er van te voren ook alvast van uit dat er uitloop zal zijn en hebben daarom een extra week ingepland voor debuggen of uitloop. Hierdoor hadden we minder stres tijdens het project en hebben we nog steeds een mooi product kunnen klaar zetten. Ook waren de sprints ingepland met een algemeen thema, sprint 1 was minigames en basis systemen, sprint 2 was een eerste build voor de playtest maken, sprint 3 was voor alles robot gerelateerd en sprint 4 voor debuggen of oudere features updaten/afmaken.
-Alle code is geschreven met de afspraken over hoe we gaan programeren in gedachte waardoor de code goed overzichtelijk is geworden.
+Bijna alle geplande features zijn binnen de geschatte tijd afgerond. We hielden vooraf al rekening met uitloop en reserveerden daarom een extra week voor debugging en mogelijke vertragingen. Daardoor hadden we minder stress en konden we toch een goed eindproduct opleveren. De sprints hadden elk een thema: sprint 1 behandelde de minigames en basissystemen, sprint 2 een eerste build voor de playtest, sprint 3 alles wat met de robot te maken had en sprint 4 debugging en het afronden of bijwerken van bestaande features.
+Alle code is volgens onze afspraken geschreven, waardoor deze overzichtelijk is gebleven.
 
 > Het mooiste is als je een video maakt van retroperspectief en hier een link plaatst naar de video.
 
 ## Wat kan beter
-Het werken op sommige branches kon van ons allebei beter. We maakten de eerste versie van een feature af en die gingen we toen mergen naar een branch waar meerdere features op staan. Maar daarna gingen we doorwerken op de branches met meerdere features inplaats van de originele branches waardoor er veel meer kans kwam op merge conflicts of andere problemen.
+Het werken in sommige branches kon beter. We maakten de eerste versie van een feature af en voegden deze samen in een branch waarin meerdere features stonden. Vervolgens werkten we verder in die gecombineerde branches in plaats van in de oorspronkelijke featurebranches. Daardoor ontstond meer kans op mergeconflicten en andere problemen.
 
 > Het mooiste is als je een video maakt van retroperspectief en hier een link plaatst naar de video.
 
-feedback voor marijn: Geen notities geplaats op code waardoor ik later nog alles langs moest gaan.
+Feedback voor Marijn: Er stonden geen opmerkingen bij de code, waardoor ik later alle code opnieuw moest bekijken.
 
 ## Voortgang van taken
 
-Alle taken zijn klaar en de game kwam eruit te zien hoe we wouden. We hebben in de planning alle details staan van features waar we problemen mee hadden. We hadden het meeste moeite met het blokken bouwen omdat we met de Unity XR toolkit library aan het werken waren, maar we konden het niet goed werkende krijgen zonder dat alle blokken heel makkelijk vast kwamen te zitten in elkaar of de grond. Daarom heb ik in week 4 van het project de blokken helemaal aangepast zodat ze altijd door elkaar heen gaan wanneer ze vastgehouden worden om de problemen te voorkomen met in elkaar vast zitten.
+Alle taken zijn afgerond en de game kwam eruit te zien zoals voorzien. In de planning staan ook de problemen die we bij verschillende features hebben gehad. De meeste moeite hadden we met het bouwen van blokken. We werkten met de Unity XR Toolkit-bibliotheek, maar de blokken bleven regelmatig aan elkaar of aan de grond vastzitten. Daarom heb ik in week 4 alle blokken aangepast, zodat ze tijdens het vasthouden door objecten heen bewegen en niet meer vastlopen.
 
 ## Verbetervoorstellen
 
-Aan het begin van het volgende project ga ik per feature in een aparte branch werken. Aan het einde van elke dag controleer ik of mijn branch is bijgewerkt met de alle veranderingen van de hoofdbranch en los ik eventuele mergeconflicten direct op. Dit doe ik tijdens het gehele project, van de start tot de einddatum. Daardoor voorkom ik dat branches verouderd raken en dat grote mergeconflicten pas laat in het project ontstaan.
+Aan het begin van het volgende project ga ik per feature in een aparte branch werken. Aan het einde van elke dag controleer ik of mijn branch alle wijzigingen van de hoofdbranch bevat en los ik eventuele mergeconflicten direct op. Dit doe ik tijdens het gehele project, van de start tot de einddatum. Daardoor voorkom ik dat branches verouderen en dat grote mergeconflicten pas laat in het project ontstaan.
 
 Voordat ik met een nieuwe feature begin, maak ik een uitgewerkte, eenvoudige aanpak. Binnen de eerste twee dagen van een feature kies ik samen in mijn team de meest geschikte aanpak op basis van haalbaarheid en benodigde tijd. Als de gekozen aanpak niet binnen de oorspronkelijke planning past plan ik de resterende werkzaamheden in de vooraf ingerichte extra projectweek.

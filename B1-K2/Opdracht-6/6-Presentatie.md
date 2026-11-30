@@ -12,6 +12,6 @@ Datum : 2026-11-26
 
 <div style="page-break-after: always;"></div>
 
-De eindpresentatie staat in de google drive onder de naam: Eindpresentatie.mp4
+De eindpresentatie staat in Google Drive onder de naam: Eindpresentatie.mp4
 
-Link naar de drive: https://drive.google.com/drive/folders/1dsDmUwHecj-JX98afhMbE7iZYyBBVvNV
+Link naar Google Drive: https://drive.google.com/drive/folders/1dsDmUwHecj-JX98afhMbE7iZYyBBVvNV

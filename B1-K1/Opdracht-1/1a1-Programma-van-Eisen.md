@@ -19,7 +19,7 @@ Datum : 2026-10-01
 | 2026-10-01 | 1.0    | Thijmen | PvE ingevuld |
 | 2026-10-01 | 1.0    | Marijn  | PvE ingevuld |
 | 2026-10-05 | 1.1    | Marijn  | Spelfouten en punctuatie verbeterd |
-| 2026-10-29 | 1.2    | Marijn  | Moscow beter genoteerd en foto toegevoegd|
+| 2026-10-29 | 1.2    | Marijn  | MoSCoW beter genoteerd en foto toegevoegd|
 | 2026-10-29 | 1.3    | Thijmen    | Uitleg opdrachtgever verbeterd|
 | 2026-11-16 | 1.4    | Marijn  | Aanleiding project toegevoegd|
 
@@ -50,13 +50,13 @@ In dit document worden de uit te voeren werkzaamheden, projectdoelstellingen, be
 
 ### Over het project en de opdrachtgever
 
-De opdrachtgever van ons project heet Marjan de Jonge en ze is van van Ruby Campus. Je kan bij Ruby langskomen als je vragen hebt over wat digitale ontwikkeling in jouw leven kan betekenen. Bij Ruby ondersteunen ze ondernemers met slimme adviezen om processen te verbeteren, bereik te vergroten en kansen te grijpen. En ze helpen studenten door hen opdrachten te geven om hun digitale skills sterker te maken. Ze hebben bijvoorbeeld een workshop gehad over hoe je met AI kan werken en ze hebben een toeristische databank genaamd Touripedia officieel gelanceerd bij Ruby zelf.
+De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 ## Behoeftebeschrijving opdrachtgever
 
 ### Aanleiding project
 
-Wij hebben een mail gekregen van de WOO om een opdracht op te pakken en dat kwam van Ruby. In de mail stonden de vraagstukken die je hieronder ziet. Met deze vraagstukken hebben wij een game idee uitgewerkt en die kort aan Marjan laten zien om te kijken of we de ideeën die we hadden verder uit konden werken. De uitgewerkte ideeën zijn uitgewerkt in het Game-Concept-Document.
+Wij hebben via de WOO een opdracht van Ruby ontvangen. In de bijgevoegde mail staan de vraagstukken die hieronder zichtbaar zijn. Op basis daarvan hebben wij een gameconcept uitgewerkt en dit kort aan Marjan gepresenteerd om te bekijken of we de ideeën verder konden ontwikkelen. Het uitgewerkte concept staat in het Game Concept Document.
 
 ![Vraagstukkenproject](../Opdracht-1/Fotos/Fotovraagstukken.png)
 
@@ -70,8 +70,8 @@ Afstemming gesprek: B1-K2/Opdracht-5/Videos/VR project opdracht afstemmen ruby.m
 
 Must have
 - : De game moet makkelijk en simpel te spelen zijn.
-- : De gebruiker kan robot bouwen door robotonderdelen te kiezen.
-- : Robots moeten iets kunnen doen (drinken, eten, spelen, dansen).
+- : De gebruiker kan een robot bouwen door robotonderdelen te kiezen.
+- : Robots moeten acties kunnen uitvoeren, zoals drinken, eten, spelen of dansen.
 - : Er moet meer te doen zijn dan alleen met robots spelen (minigames: darten, basketbal, bowlen, bouwblokken).
 
 Should have
@@ -93,8 +93,8 @@ Marijn: Notulist, programmeur, modelleur, aanspreekpunt, +31633677013, mlubbers5
 
 ## Projectgrenzen
 
-Zodra het project is afgerond, krijgt Ruby het project en komen er geen updates meer (tenzij er een gamebreaking bug in de game zit). Er komen geen transacties in de game voor echt geld. De game is bedoeld om kort gespeeld te worden, dus er komen geen uitbreidingen. Omdat de game bedoeld is voor jonge kinderen, komen er geen realistisch geweld of seksuele onderwerpen in de game voor.
+Na afronding krijgt Ruby het project, waarna er geen updates worden geleverd, tenzij zich een gamebrekende fout voordoet. Er worden geen transacties voor echt geld toegevoegd. De game is bedoeld voor kortdurend gebruik, dus worden geen uitbreidingen toegevoegd. Omdat de game voor jonge kinderen is ontwikkeld, bevat deze geen realistisch geweld of seksuele onderwerpen.
 
 ## Technische eisen
 
-Om de game te runnen, heb je een computer/laptop nodig die VR ondersteunt. Verouderde systemen gaan waarschijnlijk geen VR-projecten kunnen runnen. Daarom stellen we voor dat je ten minste Windows 10/11 hebt of alternatief macOS 10.15 of hoger. En natuurlijk heb je een VR-headset nodig. Alle nieuwere VR-headsets werken voor ons project.
+Om de game te draaien, heb je een computer of laptop nodig die VR ondersteunt. Verouderde systemen kunnen waarschijnlijk geen VR-projecten draaien. Daarom adviseren wij ten minste Windows 10 of 11; macOS 10.15 of hoger is een alternatief. Daarnaast heb je een VR-headset nodig. Onze game werkt met gangbare, nieuwere VR-headsets.

@@ -31,7 +31,7 @@ Datum : 2026-11-13
 
 ## Verantwoording
 
-Beschrijf hier welke onderdelen van het code je hebt gemaakt en welke je hebt overgenomen van een ander. Geef ook aan welke je hebt overgenomen en waarom.
+Beschrijf hier welke onderdelen van de code je hebt gemaakt en welke onderdelen je van een ander hebt overgenomen. Geef bij overgenomen code ook aan waarom dit is gedaan.
 
 Thijmen code:
 

@@ -34,6 +34,7 @@ Datum : 2026-11-16
     - [Over het project en de opdrachtgever](#over-het-project-en-de-opdrachtgever)
   - [Actoren](#actoren)
     - [Functionele eisen en omschrijving](#functionele-eisen-en-omschrijving)
+  - [User Stories](#user-stories)
   - [Definition of Done](#definition-of-done)
 
 <div style="page-break-after: always;"></div>
@@ -46,7 +47,7 @@ In dit document worden de verschillende actoren, de user stories en de definitio
 
 ### Over het project en de opdrachtgever
 
-De opdrachtgever van ons project heet Marjan de Jonge en ze is van van Ruby Campus. Je kan bij Ruby langskomen als je vragen hebt over wat digitale ontwikkeling in jouw leven kan betekenen. Bij Ruby ondersteunen ze ondernemers met slimme adviezen om processen te verbeteren, bereik te vergroten en kansen te grijpen. En ze helpen studenten door hen opdrachten te geven om hun digitale skills sterker te maken. Ze hebben bijvoorbeeld een workshop gehad over hoe je met AI kan werken en ze hebben een toeristische databank genaamd Touripedia officieel gelanceerd bij Ruby zelf.
+De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 ## Actoren
 
@@ -54,9 +55,13 @@ Omdat ons project een singleplayer game is, is de enige actor een gast, omdat di
 
 De gast staat centraal in de game en voert de volgende kernacties uit:
 
-- Een robot samenstellen: De gast gebruikt onderdelen van de robot die verspreid liggen over de kamer om een robot te maken in een robot makermachine. In de kamer liggen: Benen, torso's, hoofden, hoeden en brillen die je in de machine kunt stoppen. De hoeden en brillen zijn optioneel, als je een torso, hoofd en benen in de machine hebt kan je door middel van een knop de robot maken.
+- Een robot samenstellen: De gast gebruikt robotonderdelen die in de kamer zijn verspreid om een robot te maken met de robotmaker. In de kamer liggen benen, torso's, hoofden, hoeden en brillen die in de machine kunnen worden geplaatst. Hoeden en brillen zijn optioneel. Wanneer een torso, hoofd en benen zijn geplaatst, kan de gast via een knop de robot maken.
 
-- Interactie met de robot: Na het bouwen van de robot speelt de gast ermee. De robot krijgt bij het bouwen een eigen persoonlijkheid (Blij, enthousiast, zielig, bang). De robot kan praten en reageert op acties die de gast uitvoerd. Wanneer de gast iets goed doet in een minigame reageert de robot erop. Hierdoor bouwt de gast tijdens het spelen een band op met de AI.
+- Interactie met de robot: Na het bouwen speelt de gast met de robot. Bij het bouwen krijgt de robot willekeurig een eigen persoonlijkheid: blij, enthousiast, zielig of bang. De robot kan praten en reageert op acties die de gast uitvoert. Wanneer de gast iets goed doet in een minigame, reageert de robot daarop. Zo bouwt de gast tijdens het spelen een band op met de robot.
+
+## User stories
+
+Link naar de repo waarin alle user stories staan: https://github.com/ThijmenE/VR-project-ruby
 
 ## Definition of Done
 

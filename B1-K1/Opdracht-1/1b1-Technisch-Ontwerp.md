@@ -51,28 +51,28 @@ In dit document wordt inzicht gegeven over de verschillende technieken die gebru
 
 ### Over het project en de opdrachtgever
 
-De opdrachtgever van ons project heet Marjan de Jonge en ze is van van Ruby Campus. Je kan bij Ruby langskomen als je vragen hebt over wat digitale ontwikkeling in jouw leven kan betekenen. Bij Ruby ondersteunen ze ondernemers met slimme adviezen om processen te verbeteren, bereik te vergroten en kansen te grijpen. En ze helpen studenten door hen opdrachten te geven om hun digitale skills sterker te maken. Ze hebben bijvoorbeeld een workshop gehad over hoe je met AI kan werken en ze hebben een toeristische databank genaamd Touripedia officieel gelanceerd bij Ruby zelf.
+De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 ## UML Diagrammen
 ![UML-Chart-Robot-Interactionsoud](../Opdracht-1/Fotos/UMLChartRobotMakerMachineOud.png)
 
-Dit is de oude UML diagram. In deze diagram had ik eerst bedacht om alle onderdelen in aparte scripts aan elkaar te linken, maar terwijl ik het aan het maken was kwam ik erachter dat ik gameobjects kon linken aan elkaar. Deze onderdelen nemen de mesh en kleur over van elkaar naar de robot zelf.
+Dit is het oude UML-diagram. In dit ontwerp wilde ik alle onderdelen koppelen via aparte scripts. Tijdens het ontwikkelen ontdekte ik dat ik de GameObjects direct aan elkaar kon koppelen. De onderdelen nemen hun mesh en kleur vervolgens over op de robot.
 
 ![UML-Chart-Robot-Interactionsnieuw](../Opdracht-1//Fotos/UMLChartRobotMachineNieuw.png)
 
-Dit is de nieuwe UML diagram. Hier kun je zien dat ik in 1 script alle robot onderdelen als gameobjects heb verbonden zodat ik de mesh en kleur makkelijk kon overzetten naar de robot zelf. De mesh en kleur worden als child object uit de Socket interactors (Unity VR library script) gehaald en word dan overgezet naar het doel object.
+Dit is het nieuwe UML-diagram. Hier zie je dat alle robotonderdelen als GameObjects in één script zijn gekoppeld, waardoor de mesh en kleur gemakkelijk naar de robot kunnen worden overgezet. De mesh en kleur worden als onderliggende object uit de Socket Interactors (een script uit de Unity VR-bibliotheek) opgehaald en vervolgens op het doelobject geplaatst.
 
 ![UMLChartRobotMakerMachineoud](../Opdracht-1/Fotos/UMLChartRobotInteractionsoud.png)
 
-Dit is de oude UML diagram. In deze UML is alles los van elkaar gemaakt, maar tijdens het coderen kwam ik erachter dat het op een makkelijkere manier kon. Ik kon namelijk de Minigames praten voor de robot in een script gooien samen met het praten van de robot. Dit zorgde ervoor dat het gezamelijk in een script stond. Wij hebben tijdens het project ervoor gekozen om animaties van de robot niet te gaan gebruiken, dus dan kon er ook uit. Hieronder zie je de nieuwe UML die ik heb gemaakt.
+Dit is het oude UML-diagram. In dit ontwerp zijn alle onderdelen los van elkaar gemaakt. Tijdens het coderen ontdekte ik dat dit eenvoudiger kon door de dialogen van de robot en de tekst die bij de minigames hoort in één script te verwerken. Hierdoor stonden de functies samen in één script. Wij hebben tijdens het project ook besloten geen robotanimaties te gebruiken.
 
 ![UMLChartRobotMakerMachinenieuw](../Opdracht-1//Fotos/UMLChartRobotInteractionsnieuw.png)
 
-Dit is de nieuwe UML diagram. Ik heb 3 verschilende script gemaakt voor het praten van de robot. Robottext, dialoguemanager en Dialogue. Ik heb van Thijmen zijn Robotbutton de persoonlijkheid toegevoegd. Zelf vind ik de nieuwe UML een stuk beter, omdat het vergeleken met de andere UML het er een stuk overzichtelijker eruit ziet.
+Dit is het nieuwe UML-diagram. Ik heb drie aparte scripts gemaakt voor het praten van de robot: RobotText, DialogueManager en Dialogue. Aan de RobotButton van Thijmen heb ik de persoonlijkheid toegevoegd. Het nieuwe diagram is overzichtelijker dan het vorige ontwerp.
 
 ## Software en techniek
 
-Wij werken met Unity Editor version 6000.4.3f1. Achter alle methods willen we notities hebben staan, zodat we ook later goed weten wat alle code deed. Wij programmeren met CamelCase. Wij gaan werken in een GitHub-repository, waarin we per feature een branch aanmaken. De code wordt eerst getest op die branch door een groepsgenoot voordat die gemerged wordt naar de main branch.
+Wij werken met Unity Editor versie 6000.4.3f1. Achter alle methods willen we opmerkingen plaatsen, zodat later duidelijk is wat de code doet. Wij programmeren met camelCase. In onze GitHub-repository maken we voor elke feature een aparte branch aan. Een groepsgenoot test de code eerst op die branch voordat deze naar de main-branch wordt gemerged.
 
 ## Onderbouwing
 

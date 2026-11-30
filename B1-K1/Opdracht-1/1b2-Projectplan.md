@@ -50,7 +50,7 @@ In dit document wordt inzicht gegeven over de verschillende technieken die gebru
 
 ### Over het project en de opdrachtgever
 
-De opdrachtgever van ons project heet Marjan de Jonge en ze is van van Ruby Campus. Je kan bij Ruby langskomen als je vragen hebt over wat digitale ontwikkeling in jouw leven kan betekenen. Bij Ruby ondersteunen ze ondernemers met slimme adviezen om processen te verbeteren, bereik te vergroten en kansen te grijpen. En ze helpen studenten door hen opdrachten te geven om hun digitale skills sterker te maken. Ze hebben bijvoorbeeld een workshop gehad over hoe je met AI kan werken en ze hebben een toeristische databank genaamd Touripedia officieel gelanceerd bij Ruby zelf.
+De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 ## Betrokkenen
 
@@ -60,7 +60,7 @@ Marijn: Notulist, programmeur, modelleur, aanspreekpunt, +31633677013, mlubbers5
 
 ## Projectgrenzen
 
-Zodra het project is afgerond krijgt ruby het project en komen er geen updates meer (tenzij er een gamebreaking bug in de game zit). Er komen geen transacties in de game voor voor echt geld. De game is bedoeld om kort gespeeld te worden dus er komen geen uitbreidingen. Omdat de game bedoeld is voor jonge kinderen komt er geen realistisch geweld of seksuele onderwerpen in de game voor.
+Na afronding krijgt Ruby het project, waarna er geen updates worden geleverd, tenzij zich een gamebrekende fout voordoet. Er worden geen transacties voor echt geld toegevoegd. De game is bedoeld voor kortdurend gebruik, dus worden geen uitbreidingen toegevoegd. Omdat de game voor jonge kinderen is ontwikkeld, bevat deze geen realistisch geweld of seksuele onderwerpen.
 
 ## Prioriteiten
 
@@ -91,21 +91,21 @@ https://github.com/users/ThijmenE/projects/6/views/3
 
 Wij hebben het project staan voor 4 weken maar we hebben de planning gebaseerd op 3 weken. Als we dan nog uitlopen, is er alsnog niks aan de hand.
 
-2026-10-21 - Bij het dartbord zijn we langer bezig geweest dan we hadden verwacht. Het gooien van de pijltjes op het bord waren we al een tijdje mee bezig. De dartpijlen hadden we laten plakken aan het bord met behulp van kinematic, maar de pijltjes gooide je niet met de punt naar voren. Daar hebben we een script voor gemaakt dat de dartpijl draait en met de punt naar voren in het dartbord laat komen. Twee uur langer aan besteed dan we hadden verwacht. Geen problemen met tijdstekort.
+2026-10-21 - Bij het dartbord zijn we langer bezig geweest dan verwacht. Het gooien van de pijlen kostte ons al enige tijd. De dartpijlen moesten met behulp van Kinematic aan het bord blijven plakken, maar ze kwamen niet met de punt naar voren terecht. Daarom hebben we een script gemaakt dat de dartpijl draait en met de punt naar voren in het dartbord laat komen. Hiervoor hebben we twee uur extra nodig gehad, zonder problemen met het tijdsbestek.
 
 2026-10-21 - Menu UI was eerder af dan we hadden verwacht. We verwachtten er twee tot vier uur mee bezig te zijn, maar het werd uiteindelijk maar één tot twee uur. Geen issues gehad tijdens het maken van de UI.
 
-2026-10-21 - Bowling Minigame hadden we verwacht één tot twee uur ermee bezig te zijn. We hadden één groot issue en dat was de bowlingbal die zich niet gedroeg als een bowlingbal. We hebben daarvoor een script gemaakt dat de bal met een goede snelheid laat gaan, maar de bal laag houdt. Eerder kon je de bal veel te makkelijk omhoog gooien, maar hij wordt nu naar beneden gehaald. We hebben geen tijd verloren aan de bowlingminigame.
+2026-10-21 - Voor de bowlingminigame hadden we één tot twee uur ingepland. We kregen een belangrijk probleem met de bowlingbal, omdat deze zich niet realistisch gedroeg. Daarom hebben we een script gemaakt dat de bal op een geschikte snelheid houdt en laag laat rollen. Voorheen kon de speler de bal gemakkelijk omhoog gooien, maar nu wordt de hoogte beperkt. We hebben geen extra tijd aan de bowlingminigame verloren.
 
-2026-10-21 - Bij de basketbalminigame hadden we 30 tot 60 minuten voor ingepland, maar dat is iets meer geworden. Wij hebben de minigame wel snel klaargekregen, maar we hebben het later nog weer geüpdatet. We hebben later nog een cooldown op de score gezet, zodat je niet meer kunt valsspelen, en we hebben nog textures toegevoegd aan de ballen.
+2026-10-21 - Bij de basketbalminigame hadden we 30 tot 60 minuten ingepland, maar dat duurde iets langer. Wij hebben de minigame snel afgewerkt, maar later nog bijgewerkt. We hebben een cooldown op de score toegevoegd om vals spelen te voorkomen en textures aan de ballen toegevoegd.
 
-2026-10-21 - De reset button werkte gelijk goed. Alleen wilden we nog dat je in-game met je hand de button in kon drukken en dat duurde iets langer dan verwacht.
+2026-10-21 - De resetknop werkte direct goed. We wilden nog dat spelers de knop in-game met hun hand konden indrukken, wat iets langer duurde dan verwacht.
 
-2026-10-21 - De blokken spawner heeft langer geduurd dan verwacht. Wij hadden UI gemaakt voor het spawnen van de blokken en die op de hand van de speler gezet. We hadden ook nog een andere UI op de hand van de speler staan en dat zorgde ervoor dat ze door elkaar heen gingen. We hadden een cooldown op de spawner gezet, zodat je de blokken niet kon spammen. Maar als je het menu opende, een blok spawnde en gelijk uit het menu ging, bleef het script vastzitten waardoor alles niet meer werkte. Dat zorgde ervoor dat we veel tijd zijn verloren.
+2026-10-21 - De blokspawner heeft langer geduurd dan verwacht. We hadden een gebruikersinterface gemaakt om blokken te spawnen en deze aan de hand van de speler gekoppeld. Een andere interface op dezelfde plek zorgde ervoor dat de gebruikersinterfaces elkaar overlapten. Daarnaast hadden we een cooldown op de spawner ingesteld om spammen te voorkomen. Wanneer een speler het menu opende, een blok spawnde en het menu direct weer sloot, bleef het script vastlopen. Hierdoor hebben we veel tijd verloren.
 
-2026-10-21 - De tutorial hadden we ook op de hand van de speler gezet en dat zorgde voor problemen met de blokken spawner. Als je ze beide aanzette, gingen ze door elkaar heen. Ook hadden we een probleem met de cards van de UI, omdat hij daar doorheen moest lopen in de scene. Het heeft ons uiteindelijk geen tijd gekost.
+2026-10-21 - De tutorial hadden we aan de hand van de speler gekoppeld. Dit veroorzaakte problemen met de blokspawner: wanneer beide werden geactiveerd, overlapten ze. Ook liepen de UI-kaarten onjuist door de scène. Dit kwam doordat een instelling in de Inspector niet overeenkwam met onze aanpassingen. Uiteindelijk kostte dit ons geen extra tijd.
 
-2026-10-21 - Bij de prullenbak konden we eerst de bouwblokken niet verwijderen, omdat de instellingen in de blokken niet goed waren. Dus dat heeft ons iets meer tijd gekost dan normaal.
+2026-10-21 - Bij de prullenbak konden we eerst de bouwblokken niet verwijderen doordat de instellingen van de blokken niet juist waren. Dit kostte ons iets meer tijd dan gepland.
 
 2026-10-25 - De robotmachine kwam iets later af dan op de planning en heeft op 2026-11-04 nog toevoegingen gekregen, zodat het beter werkt met het robotpraten en modellen met meerdere meshfilters of kleuren.
 
@@ -115,4 +115,4 @@ Wij hebben het project staan voor 4 weken maar we hebben de planning gebaseerd o
 
 2026-10-28 | 2026-11-10 - Robotanimaties zijn weggehaald, omdat het niet goed kan werken met de manier waarop de robot machine is gemaakt.
 
-2026-11-2 - Het praten van de robot is afgekomen voor alle minigames, maar de zinnen voor het gooien, schudden en vallen was eerst stilgezet, omdat we eerst belangrijkere dingen af wilden, krijgen zoals de robot machine zelf helemaal klaar en de bouwblokken.
+2026-11-2 - Het praten van de robot is afgekomen voor alle minigames, maar de zinnen voor het gooien, schudden en vallen was eerst stilgezet, omdat we eerst belangrijkere dingen af wilden krijgen, zoals de robot machine zelf helemaal klaar en de bouwblokken.

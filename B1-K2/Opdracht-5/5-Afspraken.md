@@ -20,7 +20,7 @@ Datum : 2026-11-16
 | 2026-10-05 | 1.0    | Marijn     | Game Concept Document ingevuld |
 | 2026-11-13 | 1.1    | Thijmen |  Afspraken nakomen ingevuld |
 | 2026-11-13 | 1.1    | Marijn  |  Afspraken nakomen ingevuld |
-| 2026-11-16 | 1.2    | Marijn  |  Afspraken beter smart gevurmuleerd |
+| 2026-11-16 | 1.2    | Marijn  | Afspraken beter SMART geformuleerd |
 
 <div style="page-break-after: always;"></div>
 
@@ -39,17 +39,17 @@ Het project duurt 4 sprints
 
 Gedurende het project (van start tot oplevering) schrijven alle teamleden code met camelCase, zodat de code voor iedereen leesbaar blijft.
 
-Achter alle methods die worden gemaakt moet in een notitie zetten wat die method doet.
+Achter alle gemaakte methods moet een notitie staan waarin wordt beschreven wat de method doet.
 
-Voor elke aangemaakte method plaatst de schrijver van de code een comment bij de method die de functie ervan beschrijft.
+Voor elke aangemaakte method plaatst de schrijver bij de method een commentaarregel waarin de functie wordt beschreven.
 
 Wanneer tijdens een code review of test een fout wordt gevonden, plaatst degene die het oplost een korte comment achter de aangepaste regel code, zodat de wijziging voor alle groepsgenoten direct duidelijk is.
 
-Voor elke grote feature of kleine groep features, word verschillende branches aangemaakt in de repository. In Unity word er voor elke grote feature of kleine groep features een aparte scene aangemaakt om merge conflicts te voorkomen. En zodat niemand direct op de main-branch werkt.
+Voor elke grote feature of kleine groep features worden afzonderlijke branches aangemaakt in de repository. In Unity wordt voor elke grote feature of kleine groep features een aparte scene gemaakt om mergeconflicten te voorkomen. Niemand werkt direct op de main-branch.
 
-Alle nodige features worden in de Github project gestopt en worden goed op de tijdlijn genoteerd. In elke feature word beschreven hoelang je denkt dat het duurt om te maken en wanneer deze is afgerond in de beschrijving van de feature. Als er issues zijn word die in het issues blok gestopt zodat teamgenoten ernaar kunnen kijken en kan oplossen.
+Alle benodigde features worden aan het GitHub-project toegevoegd en op de tijdlijn genoteerd. Bij elke feature wordt geschat hoe lang de ontwikkeling duurt en wanneer de feature is afgerond. Issues worden in het issuesblok geplaatst, zodat teamgenoten ze kunnen bekijken en oplossen.
 
-Bij ziekte meldt het teamlid dit uiterlijk voor 9 uur's ochtends, zodat de groep er vroeg al vanaf weet en zodat we rekening kunnen houden met de planning/taken.
+Bij ziekte meldt het teamlid dit uiterlijk om 9:00 uur, zodat de groep hiervan vroeg op de hoogte is en rekening kan houden met de planning en taken.
 
 Overleg afspraken: .../B1-K2/Opdracht-5/Videos/AfsprakenPortfolio.mp4
 
@@ -63,13 +63,13 @@ In de scripts staat alles in camelCase en heeft elke method een notitie erbij st
 ![Bewijsziek](../Opdracht-5/foto's%20bewijs%20afspraken/Bewijsziek2.png)
 CoolFloppop is Thijmen op discord.
 
-De sprints die we hebben gehad staan in de github projects. Daar staat al het bewijs is van de sprints en planning. Hierdoor konden we goed zien wat haalbaar was per sprint, en we zetten een goede deadline om ons te motiveren.
+De De uitgevoerde sprints staan in het GitHub-project. Daar is ook het bewijs van de sprints en planning te vinden. Hierdoor konden we per sprint zien wat haalbaar was en stelden we realistische deadlines in om ons te motiveren.
 
-In de github kan je ook zien dat we voor elke feature een nieuwe branch hebben aangemaakt. Dit zorgt voor overzicht in de repository.
+In GitHub is te zien dat we voor elke feature een nieuwe branch hebben aangemaakt. Dit zorgt voor overzicht in de repository.
 
-We hebben alles in een branch gestopt en klaar gemaakt voordat het naar de main is gepushed. Dit zorgt ervoor dat alles in een keer goed naar de main branch gaat. Dat voorkomt merch conflicts.
+We hebben iedere feature in een aparte branch uitgewerkt en getest voordat deze naar de main-branch werd gepusht. Dit zorgt ervoor dat wijzigingen gecontroleerd naar de main-branch worden toegevoegd en voorkomt mergeconflicten.
 
-De issues die we hebben gehad in het project staan in de github projects. Als je klikt op een Userstory dan zie je comments van problemen waar we tijdens het project tegen aan zijn gelopen. Ook hebben we labels in elke Userstory staan met prioriteit, hoelang het duurt en hoelang we ermee bezig zijn geweest. Dit zorgt voor duidelijkheid in de planning en goed voor de taakverdeling.
+De issues die we tijdens het project hebben gehad, staan in het GitHub-project. Bij een user story zijn opmerkingen te vinden over problemen waar we tegenaan liepen. Ook hebben we per user story labels toegevoegd voor prioriteit, geschatte duur en werkelijk doorgebrachte tijd. Dit zorgt voor duidelijkheid in de planning en taakverdeling.
 
 De link naar onze github: https://github.com/ThijmenE/VR-project-ruby
 De link naar onze planning: https://github.com/users/ThijmenE/projects/6/views/3

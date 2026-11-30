@@ -18,11 +18,11 @@ Datum : 2026-11-12
 | ---------- | ------ | --- | ----------- |
 | 2026-09-30 | 1.0    | Thijmen    | Game Concept Document ingevuld|
 | 2026-09-30 | 1.0    | Marijn     | Game Concept Document ingevuld|
-| 2026-10-05 | 1.1    | Marijn     | Spelfouten en punctuatie verbeterd|
+| 2026-10-05 | 1.1    | Marijn     | Spelfouten en interpunctie verbeterd|
 | 2026-10-29 | 1.2    | Thijmen    | Uitleg opdrachtgever verbeterd|
-| 2026-11-4  | 1.3    | Thijmen    | Onderbouwing ingevuld|
-| 2026-11-4  | 1.3    | Marijn     | Onderbouwing ingevuld|
-| 2026-11-4  | 1.4    | Marijn     | Spelfouten en interpunctie verbeterd|
+| 2026-11-04 | 1.3    | Thijmen    | Onderbouwing ingevuld|
+| 2026-11-04 | 1.3    | Marijn     | Onderbouwing ingevuld|
+| 2026-11-04 | 1.4    | Marijn     | Spelfouten en interpunctie verbeterd|
 
 <div style="page-break-after: always;"></div>
 
@@ -64,14 +64,14 @@ In dit document wordt het game concept beschreven. Het geeft een overzicht van d
 
 ### Over het project en de opdrachtgever
 
-De opdrachtgever van ons project heet Marjan de Jonge en ze is van van Ruby Campus. Je kan bij Ruby langskomen als je vragen hebt over wat digitale ontwikkeling in jouw leven kan betekenen. Bij Ruby ondersteunen ze ondernemers met slimme adviezen om processen te verbeteren, bereik te vergroten en kansen te grijpen. En ze helpen studenten door hen opdrachten te geven om hun digitale skills sterker te maken. Ze hebben bijvoorbeeld een workshop gehad over hoe je met AI kan werken en ze hebben een toeristische databank genaamd Touripedia officieel gelanceerd bij Ruby zelf.
+De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 <div style="page-break-after: always;"></div>
 
 ## Game Overzicht
 
-In het spel moet je een robot in elkaar zetten waardoor hij "tot leven komt" en op dingen kan reageren door middel van animaties en een tekstbubbel boven zijn hoofd.
-Verder zijn er andere interactieve dingen in de kamer om mee te spelen (blokken, basketbalnet met bal, etc).
+In het spel zet je een robot in elkaar, waardoor deze "tot leven komt" en kan reageren via animaties en een tekstballon boven zijn hoofd.
+Daarnaast zijn er verschillende interactieve voorwerpen in de kamer, zoals bouwblokken en een basketbalring met bal.
 
 ### Genre
 
@@ -85,7 +85,7 @@ Verder zijn er andere interactieve dingen in de kamer om mee te spelen (blokken,
 
 | Kenmerk          | Beschrijving |
 | ---------------- | ------------ |
-| Leeftijdsgroep   |  Dit project word gemaakt voor kinderen in groep acht (11-13 jaar).|
+| Leeftijdsgroep   | Dit project is gemaakt voor kinderen in groep 8 (11-13 jaar). |
 | Gamingervaring   | Geen/Minimaal |
 | Interesses       | VR/Sandbox games |
 | PEGI-classificatie | PEGI 3     |
@@ -102,8 +102,8 @@ Verder zijn er andere interactieve dingen in de kamer om mee te spelen (blokken,
 | Kenmerk        | Beschrijving |
 | -------------- | ------------ |
 | Perspectief    | First Person |
-| Spelersmodus   | Singeplayer  |
-| Sessie lengte  | 5-15 Minuten |
+| Spelersmodus   | Singleplayer |
+| Sessielengte  | 5-15 minuten |
 
 <div style="page-break-after: always;"></div>
 
@@ -111,7 +111,7 @@ Verder zijn er andere interactieve dingen in de kamer om mee te spelen (blokken,
 
 ### Verhaal
 
-Deze game heeft geen verhaallijn, omdat het een sandbox Game is.
+Deze game heeft geen verhaallijn, omdat het een sandboxgame is.
 
 ### Setting en Wereld
 
@@ -119,12 +119,12 @@ Deze game heeft geen verhaallijn, omdat het een sandbox Game is.
 | ------------- | ------------ |
 | Tijdsperiode  | Hedendaags   |
 | Locatie(s)    | Kinder(slaap) kamer |
-| Sfeer / Toon  | Relaxed en kalm |
+| Sfeer / Toon  | Ontspannen en kalm |
 | Bijzonderheden | Geen        |
 
 ### Personages
 
-Er zijn geen belangrijke personages, omdat het een sandbox game is.
+Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 
 <div style="page-break-after: always;"></div>
 
@@ -132,7 +132,7 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 
 ### Core Loop
 
-- De speler verkent een ruimte in VR → vindt items zoals Dartpijlen, bowlingbal, basketbal. → gebruik deze items om punten te scoren in de minigames → Door punten te scoren, krijg je een reactie van de robot
+- De speler verkent een VR-ruimte en vindt voorwerpen zoals dartpijlen, een bowlingbal en een basketbal. → De speler gebruikt deze voorwerpen om punten te verdienen in de minigames. → Na het scoren krijgt de speler een reactie van de robot.
 
 ### Controls
 
@@ -141,9 +141,9 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 | Bewegen     | Linker joystick | VR    |
 | Springen    | A knop       | VR       |
 | Draaien     | Rechter joystick | VR   |
-| Knijpen     | Trigger button links en rechts | VR |
-| Oppakken    | Grip button links en rechts | VR |
-| Menu        | Menu button | VR        |
+| Knijpen     | Triggerknop links en rechts | VR |
+| Oppakken    | Gripknop links en rechts | VR |
+| Menu        | Menuknop | VR        |
 
 ### Progressie en Beloningen
 
@@ -151,7 +151,7 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 | ---------- | ------------ |
 | Progressie | Een robot in elkaar zetten |
 | Unlocks    | De robot krijgen die in elkaar is gezet |
-| Beloningen | Reacties van gemaakte robot krijgen |
+| Beloningen | Reacties van de gemaakte robot ontvangen |
 
 <div style="page-break-after: always;"></div>
 
@@ -165,8 +165,8 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 | ---------------- | ------------ |
 | ModelStijl       | Low poly meshes |
 | UI-stijl         | Cartoony     |
-| Referentiespellen| Model: Muck, UI: Slime rancher 2 |
-| Kleurenpalet     | Felle, makkelijk te identificeren kleuren (foto hieronder) |
+| Referentiespellen | Model: Muck, UI: Slime Rancher 2 |
+| Kleurenpalet     | Felle, gemakkelijk te onderscheiden kleuren (zie afbeelding hieronder) |
 
 ![Kleuren-Palet](../Opdracht-1//Fotos/KleurenPalet.png)
 
@@ -176,7 +176,7 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 | ----------------- | ------------ |
 | Muziekstijl       | Ambient      |
 | Sfeer             | Rustige achtergrond muziek |
-| Geluidseffecten   | Wanneer objecten worden opgepakt of als er op word gericht |
+| Geluidseffecten   | Bij het oppakken van objecten of het richten erop |
 | Stemopnames       | Geen         |
 
 <div style="page-break-after: always;"></div>
@@ -186,7 +186,7 @@ Er zijn geen belangrijke personages, omdat het een sandbox game is.
 | Onderdeel            | Keuze / Versie | Reden |
 | -------------------- | -------------- | ----- |
 | Game Engine          | Unity          | Wij hebben het meeste ervaring in Unity en Unity heeft een goede basis voor VR projecten. |
-| Programmeertaal      | C#             | Dit is de taal die gebruikt word in Unity. |
+| Programmeertaal      | C#             | Dit is de programmeertaal die in Unity wordt gebruikt. |
 | Versiebeheersysteem  | Git            | Alle game engines ondersteunen Git. |
 | Art tool(s)          | Blender        | Blender is gratis en wij hebben allebei ervaring hiermee. |
 | Audio tool(s)        | Unity Native Audio System | Is ingebouwd in Unity |
@@ -235,35 +235,35 @@ De game moet dus simpel op te pakken zijn voor kinderen met weinig/geen game erv
 In een sandbox is geen risico en kun je onze minigames leren, waardoor ze een goede eerste VR-ervaring kunnen krijgen.
 
 Doelgroep
-De doelgroep is basischoolleerlingen (rond de 12 jaar oud).
-We hebben deze doelgroep omdat we in overleg met Ruby hebben besloten een VR game te maken voor basischoolleerlingen, omdat ze graag een introductie willen geven aan VR.
+De doelgroep bestaat uit basisschoolleerlingen (ongeveer 12 jaar).
+We hebben deze doelgroep gekozen omdat Ruby in overleg met ons een VR-game voor basisschoolleerlingen wilde ontwikkelen om hen te introduceren in VR.
 
 Platform
 Onze game is in VR, omdat de opdrachtgever graag een VR game wil hebben om jongeren te introduceren aan VR.
 
 Speelstijl
 Het spel moet simpel zijn, zodat het makkelijk opgepakt kan worden door leerlingen.
-Daarom leek ons singeplayer de beste keuze, omdat het niet competitief kan worden wanneer je alleen speelt.
-Verder is de bedoelde speelsessie van ons spel 5-15 minuten, omdat het alleen bedoelt is als introductie tot VR en daarom waarschijnlijk alleen op locatie bij Ruby gespeeld kan worden.
+Daarom leek ons singleplayer de beste keuze, omdat het spel zonder medespelers niet competitief wordt.
+Een speelsessie duurt naar verwachting 5-15 minuten, omdat het spel dient als introductie tot VR en waarschijnlijk alleen op locatie bij Ruby wordt gespeeld.
 
 Verhaal
-Omdat de spelers alleen bij Ruby kunnen spelen, waardoor de game niet lang gespeelt kan worden, en omdat het een sandbox game is, hebben we besloten er geen verhaal aan de game toe te voegen.
+Omdat spelers het spel alleen bij Ruby kunnen spelen, is het niet bedoeld voor langdurig gebruik. Daarnaast past een verhaallijn niet bij het karakter van een sandboxgame. Daarom hebben we ervoor gekozen geen verhaal aan het spel toe te voegen.
 
 Setting en Wereld
 Het speelt af in een (kinder)kamer, omdat het goed bij de doelgroep past en een rustige omgeving is, wat weer past bij onze sfeer.
 Omdat de game in een hedendaagse tijd afspeelt, past een moderne (kinder)kamer goed bij onze sfeer.
 
 Personages
-Wij hebben geen belangrijke personages in onze game, omdat de game alleen op locatie bij Ruby gespeelt kan worden, waardoor je niet in een verhaal met allemaal personages kunt komen. Ook vinden wij dat in een sandboxgame geen personages nodig zijn.
+Wij hebben geen belangrijke personages in onze game, omdat het spel alleen op locatie bij Ruby wordt gespeeld. Ook vinden wij dat personages niet nodig zijn in een sandboxgame.
 
 Core Loop
-We hebben een makkelijke core loop gekozen waarbij de speler een kamer in vr kan ontdekken en minigames kan spelen.
+We hebben een eenvoudige core loop gekozen, waarbij de speler een kamer in VR kan ontdekken en minigames kan spelen.
 Hierdoor kan de speler vrij rondlopen en doen wat hij of zij wil.
-In de kamer zijn verschillende minigames te spelen waarbij je reacties kan krijgen van de robot. Dit past goed bij onze game, omdat het spel makkelijk te begrijpen is.
+In de kamer zijn verschillende minigames beschikbaar waarbij je reacties van de robot kunt krijgen. Dit past goed bij onze game, omdat het spel gemakkelijk te begrijpen is.
 
 Controls
-We hebben de controls van de game gekozen door wat voor ons natuurlijk voelt (grip button voor dingen oppakken omdat je dan knijpt, trigger knop voor UI knoppen omdat dat voelt als een select knop).
-De menuknoppen kunnen niet echt natuurlijk aanvoelen, maar daarom hebben we ze allemaal op de linkercontroller gestopt, zodat het overzichtelijk blijft.
+We hebben de bediening gekozen op basis van natuurlijke handelingen: de gripknop wordt gebruikt om voorwerpen vast te pakken, omdat dit overeenkomt met knijpen, en de triggerknop wordt gebruikt voor UI-knoppen, omdat dit als een selectiehandeling voelt.
+Voor de menuknoppen hebben we bewust één locatie gekozen: alle menuopties staan op de linkercontroller, zodat de bediening overzichtelijk blijft.
 
 Progressie en Beloningen
 De progressie in onze game komt neer op het maken van de robot.
@@ -271,11 +271,11 @@ Zodra de robot er is, zal hij positief reageren op de minigames die je hebt gesp
 De beloning bestaat uit de reacties van de robot op deze minigames.
 
 Visuele Stijl
-Voor de game willen we een kleurrijk kleurpalet gebruiken, omdat het voor jongere kinderen gemaakt wordt en daarom goed bij onze doelgroep zal passen.
-Verder willen we een cartoony font hebben voor onze UI teksten om dezelfde reden.
+Voor de game willen we een kleurrijk kleurenpalet gebruiken, omdat het spel voor jonge kinderen is gemaakt en daarom goed bij onze doelgroep past.
+Verder willen we een speelse, cartoony letterstijl gebruiken voor de teksten in de gebruikersinterface.
 
 Audio en Muziek
-We hebben een rustige achtergrond muziek in de game gestopt om te helpen met de sfeer van de game.
+We hebben rustige achtergrondmuziek aan de game toegevoegd om de sfeer te ondersteunen.
 
 
 **Haalbaarheid:**
@@ -284,11 +284,11 @@ Het game design van ons project is te halen, omdat we redelijk wat ervaring hebb
 
 De technologie is te halen, omdat we vooral 2 grote functies nodig hebben (robot machine maker en de robot persoonlijkheden/emoties). We kunnen hierdoor makkelijk taken verdelen zodat eerst 1 iemand de machine kan doen en de ander de emoties. Terwijl het andere teamlid bezig is met een grote functie, kan er veel gedaan worden aan kleinere systemen, zodat we de hele tijd bezig zijn.
 
-Wij denken dat dit project te halen is in 4 sprints/weken, omdat we gaan werken in de preset van VR Unity, waardoor de basis van sommige vr punten gedaan zijn.
+Wij denken dat dit project binnen vier sprints of weken haalbaar is, omdat we gebruikmaken van de VR-preset van Unity. Daardoor is een deel van de basisfunctionaliteit al voor ons ingericht.
 
 **Risico's en maatregelen:**
 
 | Risico | Kans | Impact | Maatregel |
 | ------ | ---- | ------ | --------- |
-| Tijd loopt uit op belangrijke systemen | Midden | Hoog | Wanneer er problemen komen, wordt dit aangegeven en gaat er gezamelijk gewerkt worden aan het probleem |
-| Veel tijd kwijt aan models maken | groot | laag | Als de models niet op tijd af komen, kunnen er assets gebruikt worden om deze te vervangen |
+| Tijd loopt uit op belangrijke systemen | Midden | Hoog | Wanneer problemen ontstaan, wordt dit gemeld en lossen we het gezamenlijk op |
+| Veel tijd kwijt aan het maken van modellen | Groot | Laag | Als modellen niet op tijd afkomen, kunnen bestaande assets worden gebruikt |
