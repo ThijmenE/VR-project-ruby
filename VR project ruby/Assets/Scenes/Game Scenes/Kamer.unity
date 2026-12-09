@@ -4039,7 +4039,7 @@ MonoBehaviour:
   - {fileID: 1934949688}
   - {fileID: 1830461253}
   - {fileID: 1401119153}
-  BowlingBal: {fileID: 1856909889}
+  bowlingBal: {fileID: 1856909889}
 --- !u!136 &132811711
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -11287,7 +11287,7 @@ MonoBehaviour:
   - {fileID: 892660751}
   - {fileID: 1987999283}
   - {fileID: 1375072361}
-  BowlingBal: {fileID: 0}
+  bowlingBal: {fileID: 0}
 --- !u!1 &375844895
 GameObject:
   m_ObjectHideFlags: 0
@@ -16552,7 +16552,7 @@ MonoBehaviour:
   - {fileID: 104106518}
   - {fileID: 1985779121}
   - {fileID: 2086471225}
-  BowlingBal: {fileID: 0}
+  bowlingBal: {fileID: 0}
 --- !u!1 &610186243
 GameObject:
   m_ObjectHideFlags: 0
@@ -34313,7 +34313,7 @@ MonoBehaviour:
   - {fileID: 6870660382065055845}
   - {fileID: 3430717699156926519}
   - {fileID: 380147207}
-  basketbalScore: {fileID: 2100521067}
+  basketBalScore: {fileID: 0}
 --- !u!1 &1669571822
 GameObject:
   m_ObjectHideFlags: 0
