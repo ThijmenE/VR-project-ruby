@@ -109,19 +109,16 @@ De testers kunnen zelfstandig de game uitproberen, terwijl wij keken hoe hun de 
 | #2 |	Tester2 |	2026-12-09 |  15 min |
 | #3 |	Tester3 |	2026-12-09 |	15 min |
 | #4 |	Tester4 |	2026-12-09 |	15 min |
-| #5 |	Tester5 |	2026-12-09 |	15 min |
-| #6 |	Tester6 |	2026-12-09 |	15 min |
-| #7 |	Tester7 |	2026-12-09 |	15 min |
 
 <div style="page-break-after: always;"></div>
 
-### Testplan
+## Testplan
 
 Er is een VR-bril nodig om te kunnen testen. Omdat dit een tussentijdse test is, hadden we nog geen aparte build beschikbaar. Daarom hebben we de game vanuit Unity gestart.
 
 Je hebt een app nodig van de VR bril om hem te gebruiken op je pc. Zodra de game klaar is moet de game gedownload worden uit de repository en kan daarna lokaal gelanceerd worden.
 
-### Testcases en resultaten
+## Testcases en resultaten
 
 ## Playtest 1:
 
@@ -182,54 +179,34 @@ Je hebt een app nodig van de VR bril om hem te gebruiken op je pc. Zodra de game
 | Volgnr | Functionaliteit | Scenario | Test input | Verwachte werking\output | Werkelijke werking\output | Conclusie test |
 |--------|------------------|----------|------------|--------------------------|--------------------------|----------------|
 | |Beschrijving van de functionaliteit (vaak genoemd in functioneel ontwerp) | Hoe gaat getest worden of de functie werkt? | Welke test-data gaan gebruikt worden? | Welk resultaat verwacht je van de functie? | Wat is het resultaat van de test? | Werkt de functie zoals verwacht? Indien van niet geef aan wat fout is. |
-| #1 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #1 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #1 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #1 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #1 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #1 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #1 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
-| #2 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #2 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #2 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #2 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #2 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #2 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #2 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
-| #3 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #3 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #3 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #3 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #3 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #3 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #3 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | || #1 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #4 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #4 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #4 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #4 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #4 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #4 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
-| #5 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #5 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #5 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #5 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #5 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #5 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #5 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
-| #6 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #6 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #6 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #6 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #6 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #6 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #6 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
-| #7 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | | |
-| #7 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| | |
-| #7 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| | |
-| #7 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| | |
-| #7 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| | |
-| #7 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| | |
-| #7 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| | |
+| #1 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | De tester kon de dartpijltjes goed oppakken en op het dartbord gooien. | Werkt goed. Geen aanpassingen nodig. |
+| #1 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| De tester kon de bowlingbal oppakken en gooien. Het omgooien van de kegels lukte | Werkt goed. Geen problemen waargenomen. |
+| #1 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| De tester kon de bouwblokken gebruiken om te bouwen. | Werkt goed |
+| #1 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| De tester kon basketballen, maar probeerde vals te spelen. Dit lukte minder goed dan tijdens de eerste playtest. | De aanpassingen hebben geholpen, maar het valsspelen moet verder getest worden. |
+| #1 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| De tester bekeek de controllers om de functies en knoppen te begrijpen. | De uitleg over de bediening kan duidelijker.|
+| #1 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| De blokkenspawner werkte goed en de tester kon zonder problemen blokken spawnen. | Werkt goed. Geen aanpassingen nodig. |
+| #1 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| 	De tester kon een robot bouwen en ermee praten. Het was in het begin onduidelijk dat onderdelen in de machine geplaatst moesten worden. | De robot werkt goed. De uitleg over het plaatsen van onderdelen in de machine moet duidelijker. |
+| #2 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | De tester kon de dartpijltjes goed op het dartbord gooien. Hij kon ook proberen vals te spelen door dichtbij het bord te staan. | Darten werkt goed, maar het valsspelen moet verder onderzocht worden. |
+| #2 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| De bowlingbal bleef goed laag en kon goed richting de kegels gegooid worden. | Werkt goed. Geen aanpassingen nodig. |
+| #2 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| 	Niet getest. | 	Niet getest.|
+| #2 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| De tester kon basketballen, maar bleef proberen vals te spelen. | Het valsspelen is nog niet volledig opgelost. Verdere aanpassingen zijn nodig. |
+| #2 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| Niet getest. | Niet getest.|
+| #2 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| Niet getest. | Niet getest.|
+| #2 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| De tester kon verschillende robotonderdelen combineren en de robot bouwen. Het praten met de robot werkte en werd leuk gevonden. | Werkt goed. De robotonderdelen zorgen voor veel speelplezier.|
+| #3 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | De tester kon de dartpijltjes goed op het dartbord gooien. | Werkt goed. Geen aanpassingen nodig. |
+| #3 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| 	De tester kon goed bowlen en veel kegels omgooien. Ook andere voorwerpen konden gebruikt worden om te bowlen. | Werkt goed.|
+| #3 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| Niet getest. | Niet getest.|
+| #3 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| 	De tester kon nog steeds vals spelen, ondanks de eerdere aanpassingen.| Het probleem met valsspelen is nog niet opgelost. Verdere aanpassingen zijn nodig.|
+| #3 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| Niet getest. | Niet getest. |
+| #3 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| Niet getest. | Niet getest.|
+| #3 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten|De tester kon onderdelen verzamelen en de robot bouwen. Tijdens het bouwen werd de robot onzichtbaar. Onderdelen konden door muren verdwijnen. | Er zijn nog problemen met de robot. De zichtbaarheid en botsingen van onderdelen moeten verbeterd worden. Ook moet duidelijker worden uitgelegd waarvoor de prullenbak bedoeld is.|
+| #4 | Darten | De tester pakt de dartpijltjes en gooit deze op het dartbord | Dartpijltjes, dartbord en VR-controllers | De speler kan de dartpijltjes in het dartbord gooien. | 	De tester kon de dartpijltjes oppakken, maar vond het gooien lastig doordat ze de knop niet op tijd losliet. | De bediening van het gooien moet duidelijker uitgelegd worden.|
+| #4 | Bowlen | De tester pakt de bowlingbal op en gooit deze richting de kegels| Bowlingbal en VR-controllers| De speler kan de bowlingbal oppakken en richting de kegels gooien. De bal blijft binnen de bowlingbaan.| De tester kon de bowlingbal goed gooien en alle kegels omgooien.| Werkt goed. Geen aanpassingen nodig.|
+| #4 | Bouwblokken | Speler opent bouwblokken menu, klikt op een blok en kan daarmee bouwen| Bouwblokken spawner, bouwblokken en VR-controllers| De speler kan blokken spawnen door middel van het menu en kan bouwen. bouwblokken glijden snel door elkaar heen en blijven vast zitten in de grond of andere objecten| Niet getest. | Niet getest.|
+| #4 | Basketbal | De speler pakt een basketbal en gooit deze door de basket om punten te scoren| Basketbal, basket, score-UI en VR-controllers| De speler kan de basketbal oppakken en door de basket gooien.| De tester kon basketballen, maar probeerde vals te spelen. Ze besteedde veel tijd aan deze minigame. | Het valsspelen moet verder onderzocht worden |
+| #4 | Knoppenmanager | De tester drukt op X/Y/Menu knop om een menu te openen| menu interface en VR-controllers| Speler kan drukken op de knoppen en het menu verschijnt| De tester vond de VR-bediening lastig te begrijpen en wist niet dat ze de controllers voor haar hoofd kon houden. | De uitleg over de VR-controllerknoppen moet duidelijker.|
+| #4 | Blokken spawner| De speler drukt op Y om het blokken menu te openen om daar blokken te kunnen spawnen| Spawnknoppen, blokprefabs en VR-controller| De blokken verschijnen in de scene wanneer de speler op de UI knoppen drukt| Niet getest. | Niet getest.|
+| #4 | Robot| De speler kan met behulp van de robot builder een robot bouwen die kan praten| Robot machine, robot onderdelen, robot persoonlijkheid, robot praten, en VR-controllers| De speler sleept robot onderdelen in de machine en kan een robot bouwen die kan praten| De tester kon de robot bouwen met verschillende onderdelen. Het praten met de robot werkte en werd erg leuk gevonden. | Werkt goed. Het bouwen en praten met de robot wordt positief ontvangen. |
 
 ## gebruikerstest/usability test resultaten:
 
@@ -271,17 +248,19 @@ Tester 8 las de knoppen op de controller en begreep wat deze doen. De bediening 
 
 ### Tester 1:
 
+Tester 1 begreep VR goed en hield de controllers voor zijn hoofd om de functies en knoppen te bekijken. Het bouwen met de bouwblokken en de blokkenspawner werkten goed. Bij het bouwen van de robot begreep hij eerst niet dat de onderdelen in de machine geplaatst moesten worden. Nadat hij dit doorhad, ging het bouwen goed. Hij vond het praten met de robot erg leuk en probeerde verschillende onderdelen, kleuren, hoedjes en brillen uit. Darten en bowlen werkten goed en waren makkelijk te begrijpen. Bij het basketballen probeerde hij vals te spelen, maar dit lukte minder goed door de aanpassingen. Tester 1 vond het spel erg leuk en wilde graag langer doorspelen.
+
 ### Tester 2:
+
+Tester 2 sloeg de tutorial over, omdat hij de game al tijdens de eerste playtest had gespeeld. Hij begreep VR en de bediening snel. Darten en bowlen werkten goed en waren makkelijk te spelen. Hij probeerde bij het darten en basketballen wel vals te spelen. Vooral het bouwen van de robot vond hij erg leuk. Hij verzamelde verschillende onderdelen en maakte veel combinaties met kleuren, hoedjes en brillen. De minigames speelde hij korter dan het bouwen van de robot. Tester 2 vond het spel erg leuk en was vooral bezig met het verzamelen en combineren van robotonderdelen.
 
 ### Tester 3:
 
+Tester 3 sloeg de tutorial over, omdat hij de game al eerder had gespeeld. Hij begreep VR snel en kon goed met de bediening omgaan. Darten en bowlen werkten goed. Bij het basketballen probeerde hij ondanks de aanpassingen nog steeds vals te spelen. Hij vond de robot en de verschillende onderdelen erg leuk en verzamelde deze allemaal. Tijdens het bouwen verdween de robot, waardoor hij niet zichtbaar was. Ook konden onderdelen door de muur heen gaan en daardoor verdwijnen. Tester 3 speelde alle minigames en vond het leuk om met de verschillende onderdelen te experimenteren. Hij had niet door dat de prullenbak bedoeld was voor de bouwblokken.
+
 ### Tester 4:
 
-### Tester 5:
-
-### Tester 6:
-
-### Tester 7:
+Tester 4 las de tutorial en begreep daarna wat ze moest doen. De bediening van VR vond ze in het begin lastig, omdat ze niet wist dat ze de controllers voor haar hoofd kon houden om de functies te bekijken. Het bouwen van de robot en het praten met de robot vond ze erg leuk. Bij het darten had ze moeite met gooien, omdat ze de knop niet op tijd losliet. Ze verkende de kamer uitgebreid en wilde met alle voorwerpen experimenteren. Ook bij het basketballen probeerde ze vals te spelen en speelde ze hier veel tijd mee. Het bowlen werkte goed en ze kon gemakkelijk kegels omgooien. Tester 4 was veel bezig met de robot en de verschillende onderdelen. Ze vond het spel erg leuk en bleef lang doorspelen.
 
 <div style="page-break-after: always;"></div>
 
@@ -302,6 +281,14 @@ Op basis van deze resultaten hebben wij verschillende verbeterpunten opgesteld. 
 De eisen en wensen van de opdrachtgever zijn verwerkt in de game. Er zijn nog fouten in de minigames die wij er nog uit gaan halen.
 
 Playtest 2 (Einde project):
+
+Tijdens de tweede playtest van VR Project Ruby hebben wij de game opnieuw door meerdere testers laten uitproberen. Hierbij hebben wij gekeken of de verbeteringen uit de eerste playtest goed werkten en of de verschillende minigames, de bediening en het bouwen van de robot naar behoren functioneerden.
+
+Tijdens het testen kwamen er nog wel een aantal problemen naar voren. Bij basketbal konden testers ondanks de eerdere aanpassingen nog steeds proberen vals te spelen door de bal op een oneerlijke manier door de basket te bewegen. Ook was het voor sommige testers niet duidelijk hoe de VR-controllerbediening werkte. Bij het bouwen van de robot begreep een tester niet direct dat de onderdelen in de machine geplaatst moesten worden. Daarnaast werd de robot tijdens het bouwen bij één tester onzichtbaar en konden onderdelen door muren heen verdwijnen. Ook was het niet voor iedereen duidelijk waarvoor de prullenbak bedoeld was.
+
+Op basis van deze resultaten zijn de eerste verbeteringen van de eerste playtest goed gelukt. Vooral darten, bowlen, de blokkenspawner en het bouwen van de robot functioneren goed. Er zijn nog enkele verbeterpunten die we nog moeten aanpasen. Dat is het valsspelen bij basketbal, het duidelijker maken van de bediening en de uitleg van de robotmachine. Ook moeten de problemen met de zichtbaarheid en botsingen van robotonderdelen worden opgelost.
+
+De eisen en wensen van de opdrachtgever zijn grotendeels verwerkt in de game. De tweede playtest laat zien dat de game goed speelbaar is en dat testers veel plezier hebben met de game. Er zijn nog enkele kleine verbeterpunten, maar de belangrijkste functionaliteiten werken naar behoren.
 
 ## Verbetervoorstellen
 Alle verbetervoorstellen staan genoteerd in 4-Verbetervoorstellen.md
