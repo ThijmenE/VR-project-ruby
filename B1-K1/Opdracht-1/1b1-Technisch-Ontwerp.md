@@ -54,19 +54,19 @@ In dit document wordt inzicht gegeven over de verschillende technieken die gebru
 De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
 ## UML Diagrammen
-![UML-Chart-Robot-Interactionsoud](../Opdracht-1/Fotos/UMLChartRobotMakerMachineOud.png)
+![UML-Chart-Robot-Interactionsoud](../Opdracht-1/Fotos/ThijmenUMLChartRobotMakerMachineOud.png)
 
 Dit is het oude UML-diagram. In dit ontwerp wilde ik alle onderdelen koppelen via aparte scripts. Tijdens het ontwikkelen ontdekte ik dat ik de GameObjects direct aan elkaar kon koppelen. De onderdelen nemen hun mesh en kleur vervolgens over op de robot.
 
-![UML-Chart-Robot-Interactionsnieuw](../Opdracht-1//Fotos/UMLChartRobotMachineNieuw.png)
+![UML-Chart-Robot-Interactionsnieuw](../Opdracht-1//Fotos/ThijmenUMLChartRobotMachineNieuw.png)
 
 Dit is het nieuwe UML-diagram. Hier zie je dat alle robotonderdelen als GameObjects in één script zijn gekoppeld, waardoor de mesh en kleur gemakkelijk naar de robot kunnen worden overgezet. De mesh en kleur worden als onderliggende object uit de Socket Interactors (een script uit de Unity VR-bibliotheek) opgehaald en vervolgens op het doelobject geplaatst.
 
-![UMLChartRobotMakerMachineoud](../Opdracht-1/Fotos/UMLChartRobotInteractionsoud.png)
+![UMLChartRobotMakerMachineoud](../Opdracht-1/Fotos/MarijnUMLChartRobotInteractionsoud.png)
 
 Dit is het oude UML-diagram. In dit ontwerp zijn alle onderdelen los van elkaar gemaakt. Tijdens het coderen ontdekte ik dat dit eenvoudiger kon door de dialogen van de robot en de tekst die bij de minigames hoort in één script te verwerken. Hierdoor stonden de functies samen in één script. Wij hebben tijdens het project ook besloten geen robotanimaties te gebruiken.
 
-![UMLChartRobotMakerMachinenieuw](../Opdracht-1//Fotos/UMLChartRobotInteractionsnieuw.png)
+![UMLChartRobotMakerMachinenieuw](../Opdracht-1//Fotos/MarijnUMLChartRobotInteractionsnieuw.png)
 
 Dit is het nieuwe UML-diagram. Ik heb drie aparte scripts gemaakt voor het praten van de robot: RobotText, DialogueManager en Dialogue. Aan de RobotButton van Thijmen heb ik de persoonlijkheid toegevoegd. Het nieuwe diagram is overzichtelijker dan het vorige ontwerp.
 
