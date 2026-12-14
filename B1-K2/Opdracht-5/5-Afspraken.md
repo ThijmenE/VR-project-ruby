@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-16
 
-<div style="page-break-after: always;"></div>
-
 ## Versiebeheer
 
 | Datum      | Versie | Wie | Wijzigingen |
@@ -22,13 +20,9 @@ Datum : 2026-11-16
 | 2026-11-13 | 1.1    | Marijn  |  Afspraken nakomen ingevuld |
 | 2026-11-16 | 1.2    | Marijn  | Afspraken beter SMART geformuleerd |
 
-<div style="page-break-after: always;"></div>
-
 ## Inhoudsopgave
 - [Afspraken met teamleden](#afspraken-met-teamleden)
 - [Afspraken nakomen](#afspraken-nakomen)
-
-<div style="page-break-after: always;"></div>
 
 ## Afspraken met teamleden
 

@@ -10,7 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-16
 
-<div style="page-break-after: always;"></div>
 
 ## Versiebeheer
 
@@ -22,7 +21,6 @@ Datum : 2026-11-16
 | 2026-10-05 | 1.2    | Marijn  | Spelfouten en interpunctie verbeterd|
 | 2026-11-16 | 1.3    | Marijn  | Actoren beter uitgewerkt|
 
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 
@@ -37,7 +35,6 @@ Datum : 2026-11-16
   - [User Stories](#user-stories)
   - [Definition of Done](#definition-of-done)
 
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 

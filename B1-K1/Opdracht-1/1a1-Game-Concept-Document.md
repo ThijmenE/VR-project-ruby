@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-04
 
-<div style="page-break-after: always;"></div>
-
 ## Versiebeheer
 
 | Datum      | Versie | Wie | Wijzigingen |
@@ -24,7 +22,6 @@ Datum : 2026-11-04
 | 2026-11-04 | 1.3    | Marijn     | Onderbouwing ingevuld|
 | 2026-11-04 | 1.4    | Marijn     | Spelfouten en interpunctie verbeterd|
 
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 
@@ -54,7 +51,6 @@ Datum : 2026-11-04
   - [Scope en Planning](#scope-en-planning)
   - [Onderbouwing](#onderbouwing)
 
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 
@@ -66,7 +62,6 @@ In dit document wordt het game concept beschreven. Het geeft een overzicht van d
 
 De opdrachtgever van ons project is Marjan de Jonge van Ruby Campus. Je kunt bij Ruby terecht met vragen over wat digitale ontwikkeling voor jou kan betekenen. Bij Ruby ondersteunen zij ondernemers met advies om processen te verbeteren, hun bereik te vergroten en kansen te benutten. Daarnaast krijgen studenten opdrachten om hun digitale vaardigheden te verbeteren. Zo heeft Ruby bijvoorbeeld een workshop georganiseerd over het werken met AI en is bij Ruby de toeristische databank Touripedia gelanceerd.
 
-<div style="page-break-after: always;"></div>
 
 ## Game Overzicht
 
@@ -105,7 +100,6 @@ Daarnaast zijn er verschillende interactieve voorwerpen in de kamer, zoals bouwb
 | Spelersmodus   | Singleplayer |
 | Sessielengte  | 5-15 minuten |
 
-<div style="page-break-after: always;"></div>
 
 ## Verhaal en Setting
 
@@ -126,7 +120,6 @@ Deze game heeft geen verhaallijn, omdat het een sandboxgame is.
 
 Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 
-<div style="page-break-after: always;"></div>
 
 ## Gameplay Mechanics
 
@@ -153,7 +146,6 @@ Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 | Unlocks    | De robot krijgen die in elkaar is gezet |
 | Beloningen | Reacties van de gemaakte robot ontvangen |
 
-<div style="page-break-after: always;"></div>
 
 ## Art Style en Audio
 
@@ -179,7 +171,6 @@ Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 | Geluidseffecten   | Bij het oppakken van objecten of het richten erop |
 | Stemopnames       | Geen         |
 
-<div style="page-break-after: always;"></div>
 
 ## Technische Vereisten
 
@@ -201,7 +192,6 @@ Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 | GPU        | NVIDIA GeForce GTX 1070 of AMD Radeon RX 6600 XT| NVIDIA GeForce RTX 3060 |
 | Opslag     | 512 GB  | 1 TB        |
 
-<div style="page-break-after: always;"></div>
 
 ## Scope en Planning
 
@@ -225,7 +215,6 @@ Er zijn geen belangrijke personages, omdat het een sandboxgame is.
 
 Link naar volledige planning: https://github.com/users/ThijmenE/projects/6/views/3
 
-<div style="page-break-after: always;"></div>
 
 ## Onderbouwing
 

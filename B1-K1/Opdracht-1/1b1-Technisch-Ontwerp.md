@@ -10,7 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-16
 
-<div style="page-break-after: always;"></div>
 
 ## Versiebeheer
 
@@ -23,7 +22,6 @@ Datum : 2026-11-16
 | 2026-11-16 | 1.3    | Marijn  | Nieuwe UML Charts toegevoegd |
 | 2026-11-16 | 1.3    | Thijmen | Uitleg van eigen UML diagrammen toegevoegd |
 
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 
@@ -41,7 +39,6 @@ Datum : 2026-11-16
   - [Software en techniek](#software-en-techniek)
   - [Onderbouwing](#onderbouwing)
 
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 

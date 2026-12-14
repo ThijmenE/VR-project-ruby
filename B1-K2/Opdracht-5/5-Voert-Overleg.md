@@ -10,13 +10,9 @@ Klas : 24SDG
 
 Datum : 2026-11-13
 
-<div style="page-break-after: always;"></div>
-
 ## Inhoudsopgave
 - [Daily Standup](#daily-standup)
 - [Afstemmen](#afstemmen)
-
-<div style="page-break-after: always;"></div>
 
 ## Daily Standup
 

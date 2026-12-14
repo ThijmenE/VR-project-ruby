@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-12-14
 
-<div style="page-break-after: always;"></div>
-
 ## Versiebeheer
 
 | Datum      | Versie | Wie | Wijzigingen |
@@ -20,7 +18,6 @@ Datum : 2026-12-14
 | 2026-11-16 | 1.0    | Marijn | Verbetervoorstellen op basis van oplevering en reflectie ingevuld + geholpen met verbetervoorstellen testen |
 | 2026-12-14 | 1.2    | Marijn | Verbetervoorstellen playtest 2 ingevuld|
 
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 

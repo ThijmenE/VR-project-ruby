@@ -10,7 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-13
 
-<div style="page-break-after: always;"></div>
 
 ## Versiebeheer
 
@@ -19,8 +18,6 @@ Datum : 2026-11-13
 | 2026-11-13 | 1      | Marijn | Inhoudsopgave + verantwoording ingevuld|
 | 2026-11-13 | 1      | Thijmen | verantwoording ingevuld|
 |            |        |     |             |
-
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 

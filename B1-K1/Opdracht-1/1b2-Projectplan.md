@@ -10,7 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-12-14
 
-<div style="page-break-after: always;"></div>
 
 ## Versiebeheer
 
@@ -25,7 +24,6 @@ Datum : 2026-12-14
 | 2026-11-12 | 1.5    | Marijn  | Spelfouten en interpunctie verbeterd|
 | 2026-12-14 | 1.5    | Marijn  | Afwijkingen playtest 2 ingevuld|
 
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 
@@ -41,7 +39,6 @@ Datum : 2026-12-14
   - [Planning](#planning)
   - [Afwijkingen](#afwijkingen)
 
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 

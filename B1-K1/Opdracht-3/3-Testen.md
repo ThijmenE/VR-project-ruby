@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-12-14
 
-<div style="page-break-after: always;"></div>
-
 ## Versiebeheer
 
 | Datum      | Versie | Wie | Wijzigingen |
@@ -28,8 +26,6 @@ Datum : 2026-12-14
 | 2026-12-14 |  1.5   |  Marijn | Data ingevuld playtest 2|
 
 
-<div style="page-break-after: always;"></div>
-
 ## Inhoudsopgave
 
 - [Testen](#testen)
@@ -43,8 +39,6 @@ Datum : 2026-12-14
     - [Testcases en resultaten](#testcases-en-resultaten)
   - [Eindconclusie](#eindconclusie)
   - [Verbetervoorstellen](#verbetervoorstellen)
-
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 
@@ -110,8 +104,6 @@ De testers kunnen zelfstandig de game uitproberen, terwijl wij keken hoe hun de 
 | #2 |	Tester2 |	2026-12-09 |  15 min |
 | #3 |	Tester3 |	2026-12-09 |	15 min |
 | #4 |	Tester4 |	2026-12-09 |	15 min |
-
-<div style="page-break-after: always;"></div>
 
 ## Testplan
 
@@ -262,8 +254,6 @@ Tester 3 sloeg de tutorial over, omdat hij de game al eerder had gespeeld. Hij b
 ### Tester 4:
 
 Tester 4 las de tutorial en begreep daarna wat ze moest doen. De bediening van VR vond ze in het begin lastig, omdat ze niet wist dat ze de controllers voor haar hoofd kon houden om de functies te bekijken. Het bouwen van de robot en het praten met de robot vond ze erg leuk. Bij het darten had ze moeite met gooien, omdat ze de knop niet op tijd losliet. Ze verkende de kamer uitgebreid en wilde met alle voorwerpen experimenteren. Ook bij het basketballen probeerde ze vals te spelen en speelde ze hier veel tijd mee. Het bowlen werkte goed en ze kon gemakkelijk kegels omgooien. Tester 4 was veel bezig met de robot en de verschillende onderdelen. Ze vond het spel erg leuk en bleef lang doorspelen.
-
-<div style="page-break-after: always;"></div>
 
 ## Eindconclusie
 

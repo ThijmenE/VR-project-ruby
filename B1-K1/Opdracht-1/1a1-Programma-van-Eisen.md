@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-16
 
-<div style="page-break-after: always;"></div>
-
 ## Versiebeheer
 
 | Datum      | Versie | Wie | Wijzigingen |
@@ -22,8 +20,6 @@ Datum : 2026-11-16
 | 2026-10-29 | 1.2    | Marijn  | MoSCoW beter genoteerd en foto toegevoegd|
 | 2026-10-29 | 1.3    | Thijmen    | Uitleg opdrachtgever verbeterd|
 | 2026-11-16 | 1.4    | Marijn  | Aanleiding project toegevoegd|
-
-<div style="page-break-after: always;"></div>
 
 ## Inhoudsopgave
 
@@ -39,8 +35,6 @@ Datum : 2026-11-16
   - [Betrokkenen](#betrokkenen)
   - [Projectgrenzen](#projectgrenzen)
   - [Technische eisen](#technische-eisen)
-
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 

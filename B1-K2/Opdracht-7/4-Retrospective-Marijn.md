@@ -10,8 +10,6 @@ Klas : 24SDG
 
 Datum : 2026-11-26
 
-<div style="page-break-after: always;"></div>
-
 ## Inhoudsopgave
 
 - [Evaluatieverslag voortgang](#evaluatieverslag-voortgang)
@@ -23,8 +21,6 @@ Datum : 2026-11-26
   - [Voortgang van taken](#voortgang-van-taken)
   - [Samenwerking en communicatie](#samenwerking-en-communicatie)
   - [Actiepunten](#actiepunten)
-
-<div style="page-break-after: always;"></div>
 
 ## Inleiding
 
