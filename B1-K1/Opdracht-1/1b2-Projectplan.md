@@ -8,7 +8,7 @@ Studentnummer : 0266883, 0265825
 
 Klas : 24SDG
 
-Datum : 2026-11-12
+Datum : 2026-12-14
 
 <div style="page-break-after: always;"></div>
 
@@ -23,6 +23,7 @@ Datum : 2026-11-12
 | 2026-10-27 | 1.3    | Marijn  | Datums toegevoegd aan afwijkingen|
 | 2026-11-10 | 1.4    | Thijmen | meer afwijkingen ingevuld|
 | 2026-11-12 | 1.5    | Marijn  | Spelfouten en interpunctie verbeterd|
+| 2026-12-14 | 1.5    | Marijn  | Afwijkingen playtest 2 ingevuld|
 
 <div style="page-break-after: always;"></div>
 
@@ -116,3 +117,9 @@ Wij hebben het project staan voor 4 weken maar we hebben de planning gebaseerd o
 2026-10-28 | 2026-11-10 - Robotanimaties zijn weggehaald, omdat het niet goed kan werken met de manier waarop de robot machine is gemaakt.
 
 2026-11-2 - Het praten van de robot is afgekomen voor alle minigames, maar de zinnen voor het gooien, schudden en vallen was eerst stilgezet, omdat we eerst belangrijkere dingen af wilden krijgen, zoals de robot machine zelf helemaal klaar en de bouwblokken.
+
+2026-12-09 - Tijdens playtest 2 werd de robot gebouwt, maar hij werd bij een tester ontzichtbaar. We moeten nog onderzoeken waarom dit is gebeurd.
+
+2026-12-09 - Tijdens de playtest werd er nog na aanpassingen nogsteeds vals gespeeld in het baskteballen. Check maken of de speler de bal nog in zijn handen heeft of afstand tussen bal en speler checken.
+
+2026-12-09 - Een tester had game objecten door de muur heen gedrukt. Dus muren dikker maken en voor het raam een ontzichtbare box maken.

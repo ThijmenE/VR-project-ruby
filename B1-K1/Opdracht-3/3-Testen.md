@@ -8,7 +8,7 @@ Studentnummer : 0266883, 0265825
 
 Klas : 24SDG
 
-Datum : 2026-12-08
+Datum : 2026-12-14
 
 <div style="page-break-after: always;"></div>
 
@@ -25,6 +25,7 @@ Datum : 2026-12-08
 | 2026-11-16 |  1.3   |  Thijmen | meegeholpen met formuleren|
 | 2026-11-16 |  1.4   |  Thijmen | Algemene informatie veranderd in gebruikers/usability test resultaten|
 | 2026-12-08 |  1.5   |  Marijn | voorbereiding playtest 2|
+| 2026-12-14 |  1.5   |  Marijn | Data ingevuld playtest 2|
 
 
 <div style="page-break-after: always;"></div>
@@ -284,11 +285,12 @@ Playtest 2 (Einde project):
 
 Tijdens de tweede playtest van VR Project Ruby hebben wij de game opnieuw door meerdere testers laten uitproberen. Hierbij hebben wij gekeken of de verbeteringen uit de eerste playtest goed werkten en of de verschillende minigames, de bediening en het bouwen van de robot naar behoren functioneerden.
 
-Tijdens het testen kwamen er nog wel een aantal problemen naar voren. Bij basketbal konden testers ondanks de eerdere aanpassingen nog steeds proberen vals te spelen door de bal op een oneerlijke manier door de basket te bewegen. Ook was het voor sommige testers niet duidelijk hoe de VR-controllerbediening werkte. Bij het bouwen van de robot begreep een tester niet direct dat de onderdelen in de machine geplaatst moesten worden. Daarnaast werd de robot tijdens het bouwen bij één tester onzichtbaar en konden onderdelen door muren heen verdwijnen. Ook was het niet voor iedereen duidelijk waarvoor de prullenbak bedoeld was.
+Tijdens het testen kwamen er nog wel een aantal problemen naar voren. Bij basketbal konden testers ondanks de eerdere aanpassingen nog steeds valsspelen in het basketballen. Ook was het voor sommige testers niet duidelijk hoe de VR-controllerbediening werkte. Bij het bouwen van de robot begreep een tester niet direct dat de onderdelen in de machine geplaatst moesten worden. Daarnaast werd de robot tijdens het bouwen bij een tester onzichtbaar en konden onderdelen door muren heen verdwijnen. Ook was het niet voor iedereen duidelijk waarvoor de prullenbak bedoeld was.
 
 Op basis van deze resultaten zijn de eerste verbeteringen van de eerste playtest goed gelukt. Vooral darten, bowlen, de blokkenspawner en het bouwen van de robot functioneren goed. Er zijn nog enkele verbeterpunten die we nog moeten aanpasen. Dat is het valsspelen bij basketbal, het duidelijker maken van de bediening en de uitleg van de robotmachine. Ook moeten de problemen met de zichtbaarheid en botsingen van robotonderdelen worden opgelost.
 
 De eisen en wensen van de opdrachtgever zijn grotendeels verwerkt in de game. De tweede playtest laat zien dat de game goed speelbaar is en dat testers veel plezier hebben met de game. Er zijn nog enkele kleine verbeterpunten, maar de belangrijkste functionaliteiten werken naar behoren.
 
 ## Verbetervoorstellen
+
 Alle verbetervoorstellen staan genoteerd in 4-Verbetervoorstellen.md

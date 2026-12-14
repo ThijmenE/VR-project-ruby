@@ -8,7 +8,7 @@ Studentnummer : 0266883, 0265825
 
 Klas : 24SDG
 
-Datum : 2026-11-16
+Datum : 2026-12-14
 
 <div style="page-break-after: always;"></div>
 
@@ -18,6 +18,7 @@ Datum : 2026-11-16
 | ---------- | ------ | --- | ----------- |
 | 2026-11-16 | 1.0    | Thijmen | Verbetervoorstellen op basis van de testen ingevuld |
 | 2026-11-16 | 1.0    | Marijn | Verbetervoorstellen op basis van oplevering en reflectie ingevuld + geholpen met verbetervoorstellen testen |
+| 2026-12-14 | 1.2    | Marijn | Verbetervoorstellen playtest 2 ingevuld|
 
 <div style="page-break-after: always;"></div>
 
@@ -49,7 +50,7 @@ Dit zorgt ervoor dat blokken die stil liggen niet meer kunnen bewegen tenzij ze 
 | Als een...         | Gebruiker                           |
 | Wil ik...          | Dingen kunnen bouwen                |
 | Zodat ik...        | Kan bouwen met blokken              |
-| Prioriteit  | Gemiddeld                           |
+| Prioriteit         | Gemiddeld                           |
 | Acceptatiecriteria | De bouwblokken bevriezen wanneer ze een seconde stil staan en glijden niet raar over elkaar heen wanneer ze op elkaar gezet worden |
 | Scenario           | De gebruiker bouwt met blokken en wanneer ze elkaar aanraken glijden ze niet raar over elkaar heen |
 | Bijzonderheden     | n.v.t                               |
@@ -139,6 +140,64 @@ Dit zorgt ervoor dat de speler direct de uitleg kan lezen of sluiten en weet wel
 | Scenario           | De speler start de game en ziet direct op de linkercontroller uitleg over de mogelijkheden. De speler leest deze of sluit de uitleg direct af via het eerste scherm |
 | Bijzonderheden     | n.v.t                               |
 
+### Muren dikker maken
+
+Probleem: De speler kan onderdelen door de muren en door het raam heen duwen.
+
+Oplossing:
+
+• De muren dikker maken, zodat de speler het niet er door heen kan duwen.
+
+Dit zorgt ervoor dat de game objecten niet meer kwijt kunnen
+
+| Titel              | Muren dikker maken                  |
+| ------------------ | ----------------------------------- |
+| Als een...         | Gebruiker                           |
+| Wil ik...          | Kunnen spelen met gameobject zonder de kwijt de kunnen raken door de muur |
+| Zodat ik...        | Kan blijven spelen met de game objecten |
+| Prioriteit         | Laag                                |
+| Acceptatiecriteria | De speler kan de onderdelen niet meer door de muur of het raam duwen |
+| Scenario           | De gebruiker pakt een game object en kan het niet uit de kamer duwen |
+| Bijzonderheden     | n.v.t                               |
+
+### Robot onzichtbaar
+
+Probleem: De speler kan een robot bouwen maar die kan onzichtbaar zijn
+
+Oplossing:
+
+• Moeten nog een oplossing vinden
+
+
+| Titel              | Onzichtbare robot                   |
+| ------------------ | ----------------------------------- |
+| Als een...         | Gebruiker                           |
+| Wil ik...          | Een robot maken                     |
+| Zodat ik...        | Een robot zelf in elkaar kan zetten met mijn eigen onderdelen |
+| Prioriteit         | Hoog                                |
+| Acceptatiecriteria | De gemaakte robot moet zichtbaar zijn met de geselecteerde onderdelen |
+| Scenario           | Een gebruiker stopt robot onderdelen in de machine en drukt op een knop en daarna verschijnt er een robot met de in de machine gestopte onderdelen |
+| Bijzonderheden     | n.v.t                               |
+
+### Basketbal valsspelen
+
+Probleem: De speler kan nog valsspelen met het basketballen
+
+Oplossing:
+
+• Check maken of de speler de bal nog in zijn hand heeft of een check maken met de afstand tussen de bal en de speler
+
+
+| Titel              | Basketbal valsspelen                |
+| ------------------ | ----------------------------------- |
+| Als een...         | Gebruiker                           |
+| Wil ik...          | In VR met een bal kunnen gooien door een basketbal net |
+| Zodat ik...        | Punten kan scoren zodat de robot doorop reageert |
+| Prioriteit         | Gemiddeld                           |
+| Acceptatiecriteria | Gebruiker kan basketbal door basketbal net gooien|
+| Scenario           | Gebruiker gooit de bal in de basketbal net |
+| Bijzonderheden     | n.v.t                               |
+
 ## Verbetervoorstellen op basis van je oplevering
 
 Er was geen verbetervoorstel voor ons project van de opdrachtgever.
@@ -160,7 +219,9 @@ Plan je verbetervoorstellen in. Maak een tabel met de volgende kolommen:
 |3 | Darten (Verkeerde Grip & Logica)          | Hoog      | Marijn  | 2026-10-23 | 3u | in planning |
 |4 | Bowlingbal (Physics Balans)               | Hoog      | Marijn  | 2026-10-23 | 1u | in planning |
 |5 | Tutorial Menu                             | Gemiddeld | Marijn  | 2026-10-23 | 1u | in planning |
-|6 | Verbeter voorstel                         | Hoog      |         | 2026-mm-dd |  u | in planning |
+|6 | Muren dikker maken                        | Laag      | Marijn  | 2026-12-19 | 1u | in planning |
+|6 | Robot onzichtbaar                         | Hoog      | Thijmen | 2026-12-19 | 4u | in planning |
+|6 | Basketbal valsspelen                      | Gemiddeld | Marijn  | 2026-12-19 | 1u | in planning |
 
 Alle voorstellen staan in de planning:
 ![Planning-bewijs](../Opdracht-4//Fotos/Planning-bewijs.png)
